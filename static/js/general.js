@@ -147,7 +147,7 @@ document.addEventListener("DOMContentLoaded", () => {
       let shown = 0;
 
       cards.forEach(card => {
-        const show = type === "all" || card.dataset.category === type;
+        const show = type === "all" || card.dataset.category.split(" ").includes(type);
         card.classList.toggle("hidden", !show);
         if (!show) return;
 

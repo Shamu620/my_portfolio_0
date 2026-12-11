@@ -61,9 +61,9 @@
           <h1 class="hero-name">Shalom Mumo</h1>
           <p class="hero-role">Computer Science student building reliable web and backend software.</p>
           <p class="hero-bio">
-            I build both the backend and the frontend of web applications, working mainly in Python
-            (Django and Flask) and JavaScript, with HTML and CSS for the interface and C for systems
-            fundamentals. I'm now learning Go for faster, more robust backend services.
+            I build web applications from database to interface, mainly with Python (Django, Flask and
+            FastAPI) and JavaScript. I'm currently handling the backend of Oravi, a team hackathon
+            project, and learning Go.
           </p>
           <div class="hero-buttons">
             <a href="projects.html" class="btn btn-primary">View projects <span class="arrow">&rarr;</span></a>
@@ -92,8 +92,8 @@
     <!-- ============ TECH MARQUEE ============ -->
     <div class="marquee" aria-label="Technologies I work with">
       <div class="marquee-track">
-        <span>Python</span><span>Django</span><span>Flask</span><span>JavaScript</span><span>C</span><span>Go</span><span>PostgreSQL</span><span>Docker</span><span>REST APIs</span><span>Git</span>
-        <span aria-hidden="true">Python</span><span aria-hidden="true">Django</span><span aria-hidden="true">Flask</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">C</span><span aria-hidden="true">Go</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">REST APIs</span><span aria-hidden="true">Git</span>
+        <span>Python</span><span>Django</span><span>Flask</span><span>FastAPI</span><span>JavaScript</span><span>C</span><span>Go</span><span>PostgreSQL</span><span>Docker</span><span>REST APIs</span><span>Git</span>
+        <span aria-hidden="true">Python</span><span aria-hidden="true">Django</span><span aria-hidden="true">Flask</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">C</span><span aria-hidden="true">Go</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">REST APIs</span><span aria-hidden="true">Git</span>
       </div>
     </div>
 
@@ -101,9 +101,9 @@
     <section class="section" style="padding-bottom: 0;">
       <div class="container">
         <div class="stats">
-          <div class="stat"><strong>2</strong><span>GitHub projects</span></div>
+          <div class="stat"><strong>5</strong><span>Projects, solo and team</span></div>
           <div class="stat"><strong>6</strong><span>Languages in use</span></div>
-          <div class="stat"><strong>Full-stack</strong><span>Backend and frontend</span></div>
+          <div class="stat"><strong>A</strong><span>KCSE mean grade</span></div>
           <div class="stat"><strong>Year 1</strong><span>University of Nairobi</span></div>
         </div>
       </div>
@@ -121,7 +121,7 @@
           <article class="card">
             <div class="icon-box"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
             <h3>Backend development</h3>
-            <p>Python applications in Django and Flask, REST APIs, and relational data with PostgreSQL.</p>
+            <p>Python applications in Django, Flask and FastAPI, REST APIs, and relational data with PostgreSQL.</p>
           </article>
           <article class="card">
             <div class="icon-box"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div>
@@ -149,16 +149,68 @@
               claims, with reports, search and detail dialogs for each category. A Go rewrite is planned
               for faster operations.
             </p>
-            <ul class="tags"><li>Python</li><li>Django</li><li>HTML</li><li>CSS</li></ul>
+            <ul class="tags"><li>Python</li><li>Django</li><li>PostgreSQL</li><li>Docker</li></ul>
             <div class="hero-buttons">
               <a href="novact_claims.html" class="btn btn-primary">Read the case study <span class="arrow">&rarr;</span></a>
               <a href="https://github.com/Shamu620/Claims_portal" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View code</a>
+              <a href="https://novact-claims.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Live site</a>
             </div>
           </div>
           <div class="window">
             <div class="window-bar"><i></i><i></i><i></i><em>Novact Claims Portal</em></div>
             <img src="static/images/novact_claims_dashboard.png" alt="Novact Claims dashboard screenshot" loading="lazy" decoding="async">
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MORE PROJECTS ============ -->
+    <section class="section" style="padding-bottom: 0;">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">More work</p>
+          <h2>Built solo and with teams.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-category="web solo">
+            <div class="project-img">
+              <img src="static/images/range_day.png" alt="Range Day firing lane, ready to start a session" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <h3>Range Day <span class="status">Solo</span></h3>
+              <p>A competitive browser shooting game with three modes, three difficulty levels, precision scoring and a shared online leaderboard.</p>
+              <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Supabase</li></ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://shamu620.github.io/range-day/" target="_blank" rel="noopener noreferrer">Play it</a> <a class="link-arrow" href="https://github.com/Shamu620/range-day" target="_blank" rel="noopener noreferrer">View code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="backend team">
+            <div class="project-img">
+              <div class="project-placeholder" aria-hidden="true"><strong>Patient Track System</strong><span>Hackathon prototype</span></div>
+            </div>
+            <div class="project-body">
+              <h3>Patient Track System <span class="status">Team of 5</span></h3>
+              <p>Shows reception where a patient is in their hospital visit and what is delayed. Built at a Nairobi hackathon with fictional data. I worked on part of the backend.</p>
+              <ul class="tags"><li>Python</li><li>JavaScript</li><li>Hackathon</li></ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://gnh-track.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a> <a class="link-arrow" href="https://github.com/Shamu620/Patient-track-system" target="_blank" rel="noopener noreferrer">View code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="backend team">
+            <div class="project-img">
+              <div class="project-placeholder" aria-hidden="true"><strong>Oravi</strong><span>Private repository</span></div>
+            </div>
+            <div class="project-body">
+              <h3>Oravi <span class="status">In progress</span></h3>
+              <p>A clinical communication system for safer shift handovers and care coordination, built by a team for the China Mobile International hackathon. I am handling the backend.</p>
+              <ul class="tags"><li>Python</li><li>Dart</li><li>Hackathon</li></ul>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -171,9 +223,9 @@
           <h2>What I'm working on.</h2>
         </div>
         <div class="card-grid">
-          <article class="now-card"><span class="pill pill-live">In progress</span><h3>Learning Go</h3><p>Building the foundation to write faster, more robust backend services.</p></article>
-          <article class="now-card"><span class="pill pill-plan">Planned</span><h3>Novact Claims, Go edition</h3><p>Rebuilding the claims portal in Go for faster request handling under load.</p></article>
-          <article class="now-card"><span class="pill pill-live">Exploring</span><h3>Huawei ICT Competition</h3><p>Looking at the Kenya tracks in Network, Cloud and Computing.</p></article>
+          <article class="now-card"><span class="pill pill-live">In progress</span><h3>Oravi backend</h3><p>Building the backend of our entry for the China Mobile International hackathon.</p></article>
+          <article class="now-card"><span class="pill pill-live">In progress</span><h3>Learning Go</h3><p>Building the foundation to rebuild Novact Claims as a faster Go service.</p></article>
+          <article class="now-card"><span class="pill pill-live">In progress</span><h3>First semester</h3><p>Discrete Mathematics, Physics for Computing Science, Introduction to Programming and Introduction to Computer Systems.</p></article>
         </div>
       </div>
     </section>

@@ -1285,6 +1285,27 @@ button {
 .project-card:hover .project-img img {
     transform: scale(1.06);
 }
+.project-placeholder {
+    aspect-ratio: 16 / 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(135deg, var(--p900), var(--p600));
+}
+.project-placeholder strong {
+    font: 600 1.35rem var(--font-serif);
+}
+.project-placeholder span {
+    font: 500 0.72rem var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0.8;
+}
 .img-badge {
     position: absolute;
     top: 14px;

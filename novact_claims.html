@@ -63,6 +63,7 @@
         </p>
         <div class="hero-buttons">
           <a href="https://github.com/Shamu620/Claims_portal" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View code on GitHub <span class="arrow">&rarr;</span></a>
+          <a href="https://novact-claims.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Live site</a>
           <a href="projects.html" class="btn btn-outline">All projects</a>
         </div>
       </div>
@@ -72,7 +73,7 @@
       <div class="container">
         <dl class="facts">
           <div><dt>Domain</dt><dd>Insurance claims management</dd></div>
-          <div><dt>Built with</dt><dd>Python, Django, HTML, CSS</dd></div>
+          <div><dt>Built with</dt><dd>Python, Django, PostgreSQL, JavaScript, Docker</dd></div>
           <div><dt>Claim types</dt><dd>Motor, Non-Motor, Credit Life</dd></div>
           <div><dt>Status</dt><dd>Django version built. Go edition planned.</dd></div>
         </dl>
@@ -117,6 +118,8 @@
               <li>Claims table showing client, status, category and underwriter for every claim.</li>
               <li>Search by client, a status filter, sortable columns and a selectable number of entries per page.</li>
               <li>Read-and-write claim detail dialogs for each claim category.</li>
+              <li>Role-based access and Excel exports of claims.</li>
+              <li>Trigram indexes for partial-text search, hashed one-time codes and automated tests.</li>
             </ul>
           </section>
 
@@ -159,13 +162,13 @@
               <span class="label">Current</span>
               <span class="flow-node">Browser</span><span class="flow-arrow" aria-hidden="true"></span>
               <span class="flow-node">Django app</span><span class="flow-arrow" aria-hidden="true"></span>
-              <span class="flow-node">Database</span>
+              <span class="flow-node">PostgreSQL</span>
             </div>
             <div class="flow-row">
               <span class="label">Planned</span>
               <span class="flow-node">Browser</span><span class="flow-arrow" aria-hidden="true"></span>
               <span class="flow-node hot">Go API</span><span class="flow-arrow" aria-hidden="true"></span>
-              <span class="flow-node">Database</span>
+              <span class="flow-node">PostgreSQL</span>
             </div>
           </section>
 
@@ -238,4 +241,5 @@
 
   <button class="to-top" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
   <script src="static/js/general.js"></script>
+</body>
 </html>
